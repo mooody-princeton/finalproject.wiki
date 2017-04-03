@@ -1,4 +1,3 @@
-To run locally:
 1. Clone this repository: https://github.com/mooody-princeton/finalproject (one-time) 
 2. Install MongoDB, Node, npm (one-time)
 3. On command line, navigate to 'mooody' folder
