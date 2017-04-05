@@ -7,6 +7,6 @@
    - Example: `git push -f origin commitnumber:master`
 
 - **NOTE:** If you want to clear the local database to start anew, do this:
-   1) Launch the Mongo shell by typing `mongo` in your command line
-   2) `db = new Mongo().getDB(INSERT_DATABASE_NAME_HERE)`
-   3) `db.dropDatabase()`
+   - Launch the Mongo shell by typing `mongo` in your command line
+   - `db = new Mongo().getDB(INSERT_DATABASE_NAME_HERE)`
+   - `db.dropDatabase()`
