@@ -1,0 +1,21 @@
+# How to use Github on Command Line:
+
+* You want to download Git, or see if it’s already installed on your computer: `git --version`
+* Select or create a parent directory where you want to store your local version of the project
+* `git clone [Github final project code repo link]`  to connect local folder with the Github repository
+
+* Repeat the next couple steps throughout:
+* Make changes to your local version, etc.
+* When you are ready to commit to the repository:
+* `git status`
+* `git add .` (or use git add [filename] to add an individual file)
+* `git commit -m "type message in quotes here, use present tense like 'Add feature X'"` 
+* `git push`
+* Obviously, if any of these commands return an error message, follow what the error message says and then start over
+
+* When you want to pull changes from the repository to your local copy, use `git pull`
+* Sometimes, you will encounter merge conflicts. If your text editor shows where these occur (I use Atom so I know it does), fix it. And then you’ll want to keep pushing and pulling until magic happens. (Paraphrasing Eric Li lol)
+* If you broke your local copy and want to revert back to what it was on the Github repository:
+`git stash` and then `git pull`
+
+* Don’t push code that doesn’t work!! And let us know in the group chat whether you’ve pushed, so we can all pull and stay updated.
