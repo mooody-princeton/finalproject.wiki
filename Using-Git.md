@@ -13,11 +13,10 @@
 * `git commit -m "type message in quotes here, use present tense like 'Add feature X'"` 
 * `git push`
 * Obviously, if any of these commands return an error message, follow what the error message says and then start over
+* Don’t push code that doesn’t work!! And let us know in the group chat whether you’ve pushed, so we can all pull and stay updated.
 
 ### Pulling
 * When you want to pull changes from the repository to your local copy, use `git pull`
 * Sometimes, you will encounter merge conflicts. If your text editor shows where these occur (I use Atom so I know it does), fix it. And then you’ll want to keep pushing and pulling until magic happens.
-* If you broke your local copy and want to revert back to what it was on the Github repository:
-`git stash` and then `git pull`
+* If you broke your local copy and want to revert back to what it was on the Github repository: `git stash` and then `git pull`
 
-* Don’t push code that doesn’t work!! And let us know in the group chat whether you’ve pushed, so we can all pull and stay updated.
