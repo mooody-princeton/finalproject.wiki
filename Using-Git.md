@@ -8,7 +8,7 @@
 * Make changes to your local version, etc.
 * When you are ready to commit to the repository:
 * `git status`
-* `git add .` (or use git add [filename] to add an individual file)
+* `git add .` (or use `git add [filename]` to add an individual file)
 * `git commit -m "type message in quotes here, use present tense like 'Add feature X'"` 
 * `git push`
 * Obviously, if any of these commands return an error message, follow what the error message says and then start over
