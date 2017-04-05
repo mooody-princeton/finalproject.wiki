@@ -4,10 +4,9 @@
 
 - **NOTE:** If you screw up with Git and want to revert back to an older commit, use:
 `git push -f origin last_known_good_commit:branch_name`
-
-Example: `git push -f origin commitnumber:master`
+- Example: `git push -f origin commitnumber:master`
 
 - **NOTE:** If you want to clear the local database to start anew, do this:
-1) Launch the Mongo shell by typing "mongo" in your command line
-2) db = new Mongo().getDB(INSERT_DATABASE_NAME_HERE)
-3) db.dropDatabase()
+1) Launch the Mongo shell by typing `mongo` in your command line
+2) `db = new Mongo().getDB(INSERT_DATABASE_NAME_HERE)`
+3) `db.dropDatabase()`
