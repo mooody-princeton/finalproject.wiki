@@ -14,7 +14,7 @@
 * `git push`
 * Obviously, if any of these commands return an error message, follow what the error message says and then start over
 
-# Pulling
+### Pulling
 * When you want to pull changes from the repository to your local copy, use `git pull`
 * Sometimes, you will encounter merge conflicts. If your text editor shows where these occur (I use Atom so I know it does), fix it. And then you’ll want to keep pushing and pulling until magic happens.
 * If you broke your local copy and want to revert back to what it was on the Github repository:
