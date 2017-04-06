@@ -2,11 +2,16 @@
 
 - **NOTE:** When changing schemas (i.e. when updating models), you need to abort your server and launch it again using npm start. While views are automatically updated upon a page refresh, models can't.
 
-- **NOTE:** If you screw up with Git and want to revert back to an older commit, use:
-`git push -f origin last_known_good_commit:branch_name`
+- **NOTE:** If you screw up with Git and want to revert back to an older commit: 
+   - Use `git push -f origin last_known_good_commit:branch_name`
    - Example: `git push -f origin commitnumber:master`
 
 - **NOTE:** If you want to clear the local database to start anew, do this:
    - Launch the Mongo shell by typing `mongo` in your command line
    - `db = new Mongo().getDB(INSERT_DATABASE_NAME_HERE)`
    - `db.dropDatabase()`
+
+- **NOTE:** MongoDB terminology:
+   - Schema is an object that defines the structure of any documents that will be stored in your MongoDB collection; it enables you to define types and validators for all of your data items.
+   - Model is an object that gives you easy access to a named collection, allowing you to query the collection and use the Schema to validate any documents you save to that collection. It is created by combining a Schema, a Connection, and a collection name.
+   - A collection is just a bunch of documents (one post = one document, all posts are found in one collection).
