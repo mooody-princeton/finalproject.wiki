@@ -1,5 +1,6 @@
 - **ADVICE:** Random articles about MEAN stack web dev topics that I've found useful:
    - Angular promises: http://www.dwmkerr.com/promises-in-angularjs-the-definitive-guide/
+   - Angular headers: http://spaghetti.io/cont/article/how-to-set-headers-in-angular-http/13/1.html#.WOgHwVPysxc
    - JavaScript callback functions: http://javascriptissexy.com/understand-javascript-callback-functions-and-use-them/
 
 ***
