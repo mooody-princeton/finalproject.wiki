@@ -26,7 +26,7 @@
 
 ***
 
-**_Git_**
+**_GIT_**
 
 - **NOTE:** If you screw up with Git and want to revert back to an older commit: 
    - Use `git push -f origin last_known_good_commit:branch_name`
