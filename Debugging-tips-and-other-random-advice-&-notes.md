@@ -5,6 +5,8 @@
    - Mongoose basics: http://mongoosejs.com/docs/
    - JavaScript callback functions: http://javascriptissexy.com/understand-javascript-callback-functions-and-use-them/
 
+- **NOTE:** When changing schemas (i.e. when updating models) and when changing routes in ExpressJS, you need to abort your server and launch it again using npm start. While views are automatically updated upon a page refresh, models and wiring can't.
+
 ***
 
 **_DATABASES_**
@@ -15,8 +17,6 @@
    - A collection is just a bunch of documents (one post = one document, all posts are found in one collection).
 
 - **DEBUGGING:** You can use curl http://localhost:3000/posts on the command line to examine the contents of your database. Useful for debugging. I used this to check if my data was being created and stored as I had intended; helped me narrow down the source of the error (was it due to the back-end not having the data it should have VS was it due to the front-end not extracting and using the back-end data correctly).
-
-- **NOTE:** When changing schemas (i.e. when updating models), you need to abort your server and launch it again using npm start. While views are automatically updated upon a page refresh, models can't.
 
 - **NOTE:** If you want to clear the local database to start anew, do this:
    - Launch the Mongo shell by typing `mongo` in your command line
