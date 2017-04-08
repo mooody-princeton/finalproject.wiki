@@ -10,7 +10,7 @@
 
 ***
 
-IMPORTANT! As of April 8, mooody now requires a single-document collection named "socialmood" in the database to run. So, right after you do "npm install", but BEFORE you do "npm start" and "mongod", make sure you do the following:
+IMPORTANT! As of April 8, mooody now requires a single-document collection named "socialmood" in the database to run. So, right after you do "npm install" and "mongod" (really important that you do mongod; can't open the database if you don't set a connection through mongod), but BEFORE you do "npm start", make sure you do the following:
 1) Open a shell terminal. Doesn't matter what directory you're in. Open the Mongo shell by typing:
 `mongo`
 2) Assuming that we're all still using the "news" database (see app.js), open this database by typing:
