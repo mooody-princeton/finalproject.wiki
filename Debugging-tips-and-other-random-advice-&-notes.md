@@ -34,3 +34,6 @@
 - **NOTE:** If you screw up with Git and want to revert back to an older commit: 
    - Use `git push -f origin last_known_good_commit:branch_name`
    - Example: `git push -f origin commitnumber:master`
+
+
+https://www.leightley.com/mean-stack-user-authentication-and-sms-validation-with-twilio-authy-part-1-2-developing-the-api/
