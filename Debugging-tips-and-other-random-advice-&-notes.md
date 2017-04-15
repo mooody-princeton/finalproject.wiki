@@ -35,5 +35,6 @@
    - Use `git push -f origin last_known_good_commit:branch_name`
    - Example: `git push -f origin commitnumber:master`
 
+**_MISC._**
 
-https://www.leightley.com/mean-stack-user-authentication-and-sms-validation-with-twilio-authy-part-1-2-developing-the-api/
+http://danielstudds.com/author/admin/
