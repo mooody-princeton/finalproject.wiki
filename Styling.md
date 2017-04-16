@@ -7,7 +7,7 @@ Hex codes for color styling
    - #ffeb3b (w3-yellow)
 3. Red 
    - #f44336 (w3-red)
-   - #ff7b7b (pale red)
+   - #fd7b7b (pale red)
 4. Gray
    - #bbbbbb (w3-gray)
    - #616161 (w3-dark-gray)
