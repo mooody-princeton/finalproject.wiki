@@ -2,7 +2,7 @@ Front-end:
 - Infinite scrolling
 - Transitions
 - Format displayed text
-- Make heart/flag buttons bigger
+- _Make heart/flag buttons bigger_
 
 Back-end:
 - Post/comment deletion
