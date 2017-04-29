@@ -14,8 +14,8 @@ IMPORTANT! As of April 8, mooody now requires a single-document collection named
 1) Open a shell terminal. Doesn't matter what directory you're in. Open the Mongo shell by typing:
 `mongo`
 2) Assuming that we're all still using the "news" database (see app.js), open this database by typing:
-`db = new Mongo().getDB('news')`
-3) Now, we're going to insert one document into a new collection called "socialmood" (with default values of 1 for every mood, so we never get an awkward empty chart), by doing the following:
+`db = new Mongo().getDB('news')`. Next, drop the database: `db.dropDatabase()`.
+3) Open the database again: `db = new Mongo().getDB('news')`. Now, we're going to insert one document into a new collection called "socialmood" (with default values of 1 for every mood, so we never get an awkward empty chart), by doing the following:
 `db.socialmood.insert({happy:1, sad:1, angry:1})`
 4) Write the following to make sure the collection was indeed created with the single document:
 `db.socialmood.find()`
