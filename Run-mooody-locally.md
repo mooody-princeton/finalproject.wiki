@@ -25,6 +25,7 @@ IMPORTANT! As of April 8, mooody now requires a single-document collection named
 
 ***
 Run locally with Sendgrid 4/30/17
+*REMEMBER TO LOG OUT FIRST*
 1) Download Xiao's sendgrid.env that contains the API key.
 2) Place this file in the `finalproj` folder, outside of `mooody`.
 3) Run `mongod`.
