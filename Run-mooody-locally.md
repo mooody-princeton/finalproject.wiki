@@ -29,6 +29,5 @@ Run locally with Sendgrid 4/30/17
 2) Place this file in the `finalproj` folder, outside of `mooody`.
 3) Run `mongod`.
 4) In a separate window, run `mongo`.
-5) Get the mooody database: `db = new Mongo().getDB('news')`. Next, drop the database: `db.dropDatabase()`. Then, create a new mooody database: `db = new Mongo().getDB('news')`. Finally, insert the socialmood document: `db.socialmood.insert({happy:1, relaxed:1, couldbebetter:1, stressed:1, angry:1, sad:1)}`. Verify that the collection was created with a single document: `db.socialmood.find()`. If all is well, exit: `quit()`.
-6) In the two terminal windows you will be running Mongo and NPM in, `cd` to the `finalproj` folder. In BOTH windows, type `source ./sendgrid.env`. In BOTH windows, make sure that the environment variable was set correctly: `echo $SENDGRID_API_KEY`. You must do this step every time you open a new Terminal window.
-7) `cd` into the `mooody` folder for both windows, and start normally with `mongod` and `npm start`.
+5) Get the mooody database: `db = new Mongo().getDB('news')`. Next, drop the database: `db.dropDatabase()`. Then, create a new mooody database: `db = new Mongo().getDB('news')`. Finally, insert the socialmood document: `db.socialmood.insert({happy:1, relaxed:1, couldbebetter:1, stressed:1, angry:1, sad:1})`. Verify that the collection was created with a single document: `db.socialmood.find()`. If all is well, exit: `quit()`.
+6) In the terminal window you will be running NPM in, `cd` to the `finalproj` folder. In that window, type `source ./sendgrid.env`. Make sure that the environment variable was set correctly: `echo $SENDGRID_API_KEY`. You must do this step every time you open a new Terminal window. `cd` into the `mooody` folder and run `npm start`.
