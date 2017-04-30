@@ -5,7 +5,7 @@
    - Mongoose basics: http://mongoosejs.com/docs/
    - JavaScript callback functions: http://javascriptissexy.com/understand-javascript-callback-functions-and-use-them/
 
-- **NOTE:** When changing schemas (i.e. when updating models) and when changing routes in ExpressJS, you need to abort your server and launch it again using npm start. While views are automatically updated upon a page refresh, models and wiring can't.
+- **NOTE:** When changing schemas (i.e. when updating models) and when changing routes in ExpressJS, you need to abort your server and launch it again using npm start. While views are automatically updated upon a page refresh, models and wiring can't. If your models were changed (i.e. you changed the schemas), it would be best if you wipe your database and start afresh, because new documents and old documents don't always mish-mash well together (different indices, could lead to querying errors, etc.).
 
 ***
 
@@ -34,7 +34,3 @@
 - **NOTE:** If you screw up with Git and want to revert back to an older commit: 
    - Use `git push -f origin last_known_good_commit:branch_name`
    - Example: `git push -f origin commitnumber:master`
-
-**_MISC._**
-
-http://danielstudds.com/author/admin/
