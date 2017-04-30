@@ -1,4 +1,4 @@
-**Getting started (AS OF APRIL 30, ALSO REFER TO LINDY'S INSTRUCTIONS BELOW**
+**Getting started (AS OF APRIL 30, ALSO REFER TO LINDY'S INSTRUCTIONS BELOW)**
 
 1. Clone this repository: https://github.com/mooody-princeton/finalproject (one-time) 
 2. Install MongoDB, Node, npm (one-time)
