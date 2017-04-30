@@ -24,7 +24,6 @@ IMPORTANT! As of April 8, mooody now requires a single-document collection named
 `db.socialmood.find()`
 5) It all is well, you can now exit the Mongo shell by simply typing:
 `quit()`
-6) Move the sendgrid.env file to /mooody. Then, type `source ./sendgrid.env`.
 
 ***
 
