@@ -1,11 +1,7 @@
 Front-end:
 
 Katelyn:
-- Format displayed text in posts and comments (_justified_, line spacing, etc.)
-- Format stuff in About/Terms&Conditions/Privacy Policy (maybe some text decorations, basic text formatting, etc.)
-- Format the stuff in the "Write a post" pop-up
-- Format the stuff in the "Help someone feel better" pop-up
-- Format the way messages are displayed in the new Messages page
+- Done with everything I had planned
 
 Lindy:
 - Look into deployment
