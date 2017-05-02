@@ -1,12 +1,5 @@
-Front-end:
-
-Katelyn:
-- Done with everything I had planned
-
 Lindy:
 - Look into deployment
-
-Back-end:
 
 Jesse:
 - Points/banning system
