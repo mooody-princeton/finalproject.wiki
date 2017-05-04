@@ -3,7 +3,6 @@ Lindy:
 
 Jesse:
 - Points/banning system
-- Search (should be a one-liner in index.ejs probably)
 
 Xiao:
 - Done with everything I had planned
